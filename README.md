@@ -1,2 +1,2 @@
 # beagle-blog
-this is the blog
+this is the blog.
